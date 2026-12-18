@@ -198,3 +198,6 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for the full contribution guide.
 
 <!-- handsoff-issue-426 -->
 - #426: Keep the payout lock lookup and its storage identity in one helper
+
+<!-- handsoff-issue-427 -->
+- #427: Advance the Split payment root when an accepted payment is recorded
